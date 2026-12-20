@@ -2,7 +2,7 @@
 
 A lightweight, self-hosted URL shortener built with Next.js. Designed for simplicity, performance, and ease of deployment.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Next.js](https://img.shields.io/badge/Next.js-14.0-black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.0-38bdf8)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ed)
@@ -102,4 +102,4 @@ AUTH_KEY=your-secure-secret-key docker compose up -d
 
 ## 📄 License
 
-This project is open-sourced software licensed under the [MIT license](LICENSE).
+This project is licensed under [MITNC-1.0](LICENSE) — © 2026 cupkappu.

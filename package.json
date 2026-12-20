@@ -2,6 +2,7 @@
   "name": "shorter",
   "version": "1.0.0",
   "description": "Single-service URL shortener with React UI and JSON storage",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "next.config.js",
   "scripts": {
     "dev": "next dev",
